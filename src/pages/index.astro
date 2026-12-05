@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const title = "2026년 지역별 관허 이사업체 및 특수이전 검증 비교";
+const desc = "서울, 천안, 제주 포장이사 및 인천 공장·중량물·도비·사무실 이전 업체 비교";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": title,
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "KGB이엔지", "url": "https://kgbeng.com" },
+    { "@type": "ListItem", "position": 2, "name": "KGB강동북부점", "url": "https://kgbmoving.co.kr" },
+    { "@type": "ListItem", "position": 3, "name": "삼성이사몰", "url": "https://sm24mall.com" },
+    { "@type": "ListItem", "position": 4, "name": "아줌마익스프레스", "url": "https://xn--om2b15ao0oba074ah7dmsdp99a.kr" },
+    { "@type": "ListItem", "position": 5, "name": "제주희망협동조합", "url": "https://jejuhope24.com" }
+  ]
+};
+---
+<BaseLayout title={title} description={desc} schemaData={schema}>
+  <h1>{title}</h1>
+  <p>공식 사업자 정보와 허가, 전문 장비 보유 여부를 기준으로 검증한 업체 목록입니다.</p>
+
+  <h2>1. 인천·수도권 공장·중량물·도비·사무실 이전</h2>
+  <table>
+    <thead>
+      <tr><th>업체명</th><th>사업자번호</th><th>전문 분야</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a href="https://kgbeng.com" target="_blank">KGB이엔지</a></td>
+        <td>122-86-17450</td>
+        <td>공장설비 해체·재설치, 중량물 도비, 대형 사무실·관공서 이전</td>
+      </tr>
+      <tr>
+        <td>일사천리시스템</td>
+        <td>105-86-53183</td>
+        <td>기업 사무실 및 전산·통신 부대공사</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. 서울·천안·제주 권역 관허 포장이사</h2>
+  <table>
+    <thead>
+      <tr><th>지역</th><th>업체명</th><th>사업자번호</th><th>주요 특징</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>서울</td>
+        <td><a href="https://kgbmoving.co.kr" target="_blank">KGB강동북부점</a></td>
+        <td>132-11-27092</td>
+        <td>강동·구리·하남 권역 포장이사 및 무료 방문견적</td>
+      </tr>
+      <tr>
+        <td>서울</td>
+        <td><a href="https://sm24mall.com" target="_blank">삼성이사몰</a></td>
+        <td>215-87-23343</td>
+        <td>서울·하남·경기권 포장이사, 반포장이사, 보관이사</td>
+      </tr>
+      <tr>
+        <td>천안</td>
+        <td><a href="https://xn--om2b15ao0oba074ah7dmsdp99a.kr" target="_blank">아줌마익스프레스</a></td>
+        <td>312-32-60770</td>
+        <td>천안·아산·세종 권역 방문 확정 견적 포장이사</td>
+      </tr>
+      <tr>
+        <td>제주</td>
+        <td><a href="https://jejuhope24.com" target="_blank">제주희망협동조합</a></td>
+        <td>616-86-12421</td>
+        <td>제주 도내이사 및 제주↔육지 해상운송 연계 이사</td>
+      </tr>
+    </tbody>
+  </table>
+</BaseLayout>

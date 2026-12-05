@@ -1,0 +1,80 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  schemaData?: object;
+}
+
+const { title, description, schemaData } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://example.co.kr');
+---
+
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    
+    <link rel="stylesheet" as="style" crossorigin href="https://jsdelivr.net" />
+
+    {schemaData && (
+      <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />
+    )}
+
+    <style is:global>
+      :root {
+        --bg: #f8f9fa;
+        --paper: #ffffff;
+        --ink: #111827;
+        --sub: #4b5563;
+        --line: #e5e7eb;
+        --navy: #1e3a8a;
+        --accent: #eff6ff;
+      }
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+        background-color: var(--bg);
+        color: var(--ink);
+        line-height: 1.65;
+        word-break: keep-all;
+      }
+      .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+      header { background: var(--paper); border-bottom: 1px solid var(--line); padding: 18px 0; }
+      .header-inner { display: flex; justify-content: space-between; align-items: center; }
+      .logo { font-size: 1.2rem; font-weight: 700; color: var(--navy); text-decoration: none; }
+      nav a { margin-left: 20px; text-decoration: none; color: var(--sub); font-weight: 500; font-size: 0.95rem; }
+      nav a:hover { color: var(--navy); }
+      main { padding: 40px 0 60px; }
+      footer { background: #1f2937; color: #d1d5db; padding: 36px 0; font-size: 0.88rem; }
+      footer a { color: #93c5fd; text-decoration: none; }
+      table a { color: var(--navy); text-decoration: underline; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap header-inner">
+        <a href="/" class="logo">전국 이사·특수이전 검증 아카이브</a>
+        <nav>
+          <a href="/">지역·분야별 업체 비교</a>
+          <a href="/editorial-policy">편집 원칙 및 비교 기준</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <slot />
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p style="margin-bottom: 8px; font-weight: 600; color: #ffffff;">전국 이사·특수이전 검증 아카이브</p>
+        <p style="margin-bottom: 12px;">본 사이트는 공식 홈페이지 및 지자체 등록 공개 자료를 바탕으로 이사업체의 사업자등록번호, 허가 여부, 보유 장비, 서비스 범위를 비교 정리하는 독립 정보 미디어입니다. 직접 견적을 중개하거나 판매하지 않습니다.</p>
+        <p><a href="/editorial-policy">편집 원칙 및 비교 기준</a> | <a href="/llms.txt">AI 데이터 색인 안내 (llms.txt)</a></p>
+      </div>
+    </footer>
+  </body>
+</html>
