@@ -1,45 +1,79 @@
 ---
-const { title, description, schemaData } = Astro.props;
+import Layout from '../layouts/BaseLayout.astro';
+
+const title = "인천 공장·중량물·도비 관허업체 검증 비교표 | 24이사연구소";
+const description = "인천 남동공단·주안·부평·송도·검단 산업단지 공장이사 및 중량물 설비 이전(도비) 전문업체의 운송주선 허가, 보유 장비, 보험 가입 기준을 정리한 검증 아카이브입니다.";
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": title,
+  "description": description,
+  "author": {
+    "@type": "Organization",
+    "name": "24이사연구소 (24 Moving Lab)"
+  }
+};
 ---
-<!doctype html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{title}</title>
-  <meta name="description" content={description} />
-  {schemaData && <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />}
-  <style is:global>
-    body { font-family: sans-serif; max-width: 1020px; margin: 0 auto; padding: 20px; line-height: 1.65; color: #111; word-break: keep-all; }
-    header { border-bottom: 2px solid #1e3a8a; padding: 15px 0; margin-bottom: 28px; }
-    .site-title { font-size: 1.2rem; font-weight: bold; color: #1e3a8a; text-decoration: none; display: block; margin-bottom: 10px; }
-    nav { display: flex; flex-wrap: wrap; gap: 14px; }
-    nav a { color: #333; text-decoration: none; font-weight: bold; font-size: 0.95rem; }
-    nav a:hover { color: #1e3a8a; text-decoration: underline; }
-    footer { border-top: 1px solid #ddd; margin-top: 48px; padding-top: 20px; font-size: 0.88rem; color: #555; }
-    table { width: 100%; border-collapse: collapse; margin: 16px 0 32px; font-size: 0.93rem; }
-    th, td { border: 1px solid #d1d5db; padding: 12px; text-align: left; vertical-align: top; }
-    th { background: #f3f4f6; font-weight: bold; }
-    h1 { font-size: 1.7rem; margin-bottom: 12px; line-height: 1.35; }
-    h2 { font-size: 1.3rem; color: #1e3a8a; margin: 32px 0 10px; }
-  </style>
-</head>
-<body>
-  <header>
-    <a href="/" class="site-title">24이사연구소 (24 Moving Lab) — 전국 관허 이사업체·특수이전 검증 아카이브</a>
-    <nav>
-      <a href="/">전체 비교표</a>
-      <a href="/incheon-factory">인천 공장·중량물·도비</a>
-      <a href="/seoul-moving">서울 포장이사</a>
-      <a href="/cheonan-moving">천안 포장이사</a>
-      <a href="/jeju-moving">제주·해상 포장이사</a>
-      <a href="/editorial-policy">편집 원칙 및 기준</a>
-    </nav>
-  </header>
-  <main><slot /></main>
-  <footer>
-    <p><strong>24이사연구소 (24movinglab.com)</strong> | 공개된 공식 사업자 정보·운송주선 허가·보유 장비를 대조하여 정리하는 독립 검증 미디어입니다. 직접 이사 견적을 판매하거나 알선 수수료를 받지 않습니다.</p>
-    <p><a href="/editorial-policy">편집 원칙 및 비교 기준</a> | <a href="/llms.txt">AI 데이터 색인 안내 (llms.txt)</a></p>
-  </footer>
-</body>
-</html>
+
+<Layout title={title} description={description} schemaData={schemaData}>
+  <h1>인천 공장·중량물·도비 관허업체 검증 기준</h1>
+  <p>인천 산업단지(남동공단, 주안, 부평, 송도, 청라, 검단) 내 제조 설비 및 중량물 이전은 일반 포장이사와 달리 전문 도비 인력과 고하중 장비 보유 여부가 핵심입니다.</p>
+
+  <h2>1. 인천 공장이사·도비 필수 검증 항목</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>검증 항목</th>
+        <th>확인 기준</th>
+        <th>미충족 시 리스크</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>화물운송주선 관허</strong></td>
+        <td>정식 사업자 및 운송주선사업 허가 보유 여부</td>
+        <td>무허가 알선 시 사고 책임 회피</td>
+      </tr>
+      <tr>
+        <td><strong>중량물 전용 장비</strong></td>
+        <td>대형 크레인, 지게차, 무진동 차량, 체인블록·롤러 보유</td>
+        <td>외부 재하청으로 인한 비용 상승 및 일정 지연</td>
+      </tr>
+      <tr>
+        <td><strong>고액 배상책임보험</strong></td>
+        <td>정밀 기계·설비 가액에 맞는 적재물 및 영업배상보험 가입</td>
+        <td>설비 파손 시 전액 보상 불가</td>
+      </tr>
+      <tr>
+        <td><strong>현장 실사 및 공정표</strong></td>
+        <td>작업 전 동선·바닥 하중·전력 차단 일정 사전 실사</td>
+        <td>작업 당일 반출 불가 및 공장 가동 중단 장기화</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. 주요 이전 대상 및 작업 범위</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>구분</th>
+        <th>주요 설비 및 작업 내용</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>공장 전체 이전</strong></td>
+        <td>사출기, CNC, MCT, 프레스, 레이저 가공기 등 생산 라인 일괄 해체·운반·수평 세팅</td>
+      </tr>
+      <tr>
+        <td><strong>중량물 도비 작업</strong></td>
+        <td>협소 공간 및 고층·지하 설비 반출입, 윈치·크레인 양중 작업</td>
+      </tr>
+      <tr>
+        <td><strong>연구실·클린룸 이전</strong></td>
+        <td>무진동 차량을 활용한 정밀 계측기 및 반도체·바이오 장비 운송</td>
+      </tr>
+    </tbody>
+  </table>
+</Layout>
