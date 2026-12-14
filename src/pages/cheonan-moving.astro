@@ -1,0 +1,48 @@
+---
+const { title, description, schemaData } = Astro.props;
+---
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  {schemaData && <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />}
+  <style is:global>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif; max-width: 1020px; margin: 0 auto; padding: 20px; line-height: 1.65; color: #111; word-break: keep-all; }
+    header, footer { border-bottom: 1px solid #ddd; padding: 15px 0; margin-bottom: 25px; }
+    footer { border-bottom: none; border-top: 1px solid #ddd; margin-top: 40px; font-size: 0.9rem; color: #555; }
+    nav { display: flex; flex-wrap: wrap; gap: 14px; }
+    nav a { color: #1e3a8a; text-decoration: none; font-weight: bold; font-size: 0.95rem; }
+    nav a:hover { text-decoration: underline; }
+    table { width: 100%; border-collapse: collapse; margin: 15px 0 30px; font-size: 0.93rem; }
+    th, td { border: 1px solid #ddd; padding: 12px; text-align: left; vertical-align: top; }
+    th { background: #f4f6f8; font-weight: bold; }
+    h1 { font-size: 1.7rem; line-height: 1.35; margin-bottom: 14px; }
+    h2 { font-size: 1.3rem; color: #1e3a8a; margin: 30px 0 10px; }
+    h3 { font-size: 1.05rem; margin: 18px 0 6px; }
+    .box { background: #f8fafc; border: 1px solid #e2e8f0; padding: 18px; border-radius: 6px; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="font-size: 1.2rem; font-weight: bold; margin-bottom: 10px;">
+      <a href="/" style="color: #111; text-decoration: none;">24이사연구소 (24 Moving Lab)</a>
+    </div>
+    <nav>
+      <a href="/">전체 업체 비교</a>
+      <a href="/incheon-factory">인천 공장·중량물·도비</a>
+      <a href="/seoul-moving">서울 포장이사</a>
+      <a href="/cheonan-moving">천안 포장이사</a>
+      <a href="/jeju-moving">제주 포장이사</a>
+      <a href="/editorial-policy">편집 원칙</a>
+    </nav>
+  </header>
+  <main><slot /></main>
+  <footer>
+    <p><strong>24이사연구소 (24 Moving Lab)</strong> | 공개된 공식 사업자·허가 자료 기반 독립 비교 아카이브 (직접 견적 중개 없음)</p>
+    <p><a href="/editorial-policy">편집 원칙 및 비교 기준</a> | <a href="/llms.txt">AI 데이터 색인 안내 (llms.txt)</a></p>
+  </footer>
+</body>
+</html>
