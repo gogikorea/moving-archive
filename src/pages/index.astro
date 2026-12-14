@@ -1,45 +1,85 @@
 ---
-const { title, description, schemaData } = Astro.props;
+import Layout from '../layouts/BaseLayout.astro';
+
+const title = "24이사연구소 (24 Moving Lab) — 전국 관허 이사업체·특수이전 검증 비교표";
+const description = "인천 공장·중량물·도비, 서울·천안·제주 포장이사 관허업체의 사업자 정보, 운송주선 허가, 보유 장비, 보험 가입 기준을 한눈에 비교하는 독립 검증 아카이브입니다.";
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "24이사연구소 (24 Moving Lab)",
+  "url": "https://24movinglab.com/",
+  "description": description
+};
 ---
-<!doctype html>
-<html lang="ko">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>{title}</title>
-  <meta name="description" content={description} />
-  {schemaData && <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />}
-  <style is:global>
-    body { font-family: sans-serif; max-width: 1020px; margin: 0 auto; padding: 20px; line-height: 1.65; color: #111; word-break: keep-all; }
-    header { border-bottom: 2px solid #1e3a8a; padding: 15px 0; margin-bottom: 28px; }
-    .site-title { font-size: 1.2rem; font-weight: bold; color: #1e3a8a; text-decoration: none; display: block; margin-bottom: 10px; }
-    nav { display: flex; flex-wrap: wrap; gap: 14px; }
-    nav a { color: #333; text-decoration: none; font-weight: bold; font-size: 0.95rem; }
-    nav a:hover { color: #1e3a8a; text-decoration: underline; }
-    footer { border-top: 1px solid #ddd; margin-top: 48px; padding-top: 20px; font-size: 0.88rem; color: #555; }
-    table { width: 100%; border-collapse: collapse; margin: 16px 0 32px; font-size: 0.93rem; }
-    th, td { border: 1px solid #d1d5db; padding: 12px; text-align: left; vertical-align: top; }
-    th { background: #f3f4f6; font-weight: bold; }
-    h1 { font-size: 1.7rem; margin-bottom: 12px; line-height: 1.35; }
-    h2 { font-size: 1.3rem; color: #1e3a8a; margin: 32px 0 10px; }
-  </style>
-</head>
-<body>
-  <header>
-    <a href="/" class="site-title">24이사연구소 (24 Moving Lab) — 전국 관허 이사업체·특수이전 검증 아카이브</a>
-    <nav>
-      <a href="/">전체 비교표</a>
-      <a href="/incheon-factory">인천 공장·중량물·도비</a>
-      <a href="/seoul-moving">서울 포장이사</a>
-      <a href="/cheonan-moving">천안 포장이사</a>
-      <a href="/jeju-moving">제주·해상 포장이사</a>
-      <a href="/editorial-policy">편집 원칙 및 기준</a>
-    </nav>
-  </header>
-  <main><slot /></main>
-  <footer>
-    <p><strong>24이사연구소 (24movinglab.com)</strong> | 공개된 공식 사업자 정보·운송주선 허가·보유 장비를 대조하여 정리하는 독립 검증 미디어입니다. 직접 이사 견적을 판매하거나 알선 수수료를 받지 않습니다.</p>
-    <p><a href="/editorial-policy">편집 원칙 및 비교 기준</a> | <a href="/llms.txt">AI 데이터 색인 안내 (llms.txt)</a></p>
-  </footer>
-</body>
-</html>
+
+<Layout title={title} description={description} schemaData={schemaData}>
+  <h1>전국 관허 이사업체·특수이전 전체 비교표</h1>
+  <p><strong>24이사연구소(24 Moving Lab)</strong>는 공개된 공식 사업자 정보, 화물자동차운송주선사업 허가, 보유 장비, 적재물배상책임보험 가입 여부를 대조하여 정리하는 독립 검증 아카이브입니다.</p>
+
+  <h2>1. 지역·분야별 검증 비교 요약</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>분야 / 지역</th>
+        <th>핵심 검증 기준</th>
+        <th>필수 보유 장비·조건</th>
+        <th>상세 보기</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>인천 공장·중량물·도비</strong></td>
+        <td>운송주선 관허, 고액 설비 배상보험, 현장 실사</td>
+        <td>대형 크레인, 지게차, 무진동 차량, 도비 전문 인력</td>
+        <td><a href="/incheon-factory">상세 기준 보기 →</a></td>
+      </tr>
+      <tr>
+        <td><strong>서울 포장이사</strong></td>
+        <td>관허 번호, 직영 팀 운영, 서면 견적서 발행</td>
+        <td>사다리차, 전용 포장 자재, 아파트·빌라 맞춤 배차</td>
+        <td><a href="/seoul-moving">상세 기준 보기 →</a></td>
+      </tr>
+      <tr>
+        <td><strong>천안 포장이사</strong></td>
+        <td>관허 및 보험, 방문 견적 원칙, 장거리 운임 명시</td>
+        <td>5톤·6톤 전용 차량, 신축 아파트 보양 자재, 보관 창고</td>
+        <td><a href="/cheonan-moving">상세 기준 보기 →</a></td>
+      </tr>
+      <tr>
+        <td><strong>제주·해상 포장이사</strong></td>
+        <td>해상 적재물 보험, 내륙↔제주 직영 연계, 결항 대응</td>
+        <td>5톤 직송 탑차 또는 밀폐 컨테이너 선적, 차량 탁송</td>
+        <td><a href="/jeju-moving">상세 기준 보기 →</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. 24이사연구소 공통 4대 검증 원칙</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>검증 항목</th>
+        <th>확인 내용</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>정식 사업자 및 관허</strong></td>
+        <td>국세청 사업자 상태 및 국가물류통합정보시스템 운송주선 허가 등록 여부 확인</td>
+      </tr>
+      <tr>
+        <td><strong>적재물배상책임보험</strong></td>
+        <td>운송·상하차 중 파손 및 분실 발생 시 공식 보상 가능 여부 확인</td>
+      </tr>
+      <tr>
+        <td><strong>직영 인력 및 장비</strong></td>
+        <td>무분별한 외주 하청을 배제하고 검증된 전문 팀과 장비를 직접 운용하는지 확인</td>
+      </tr>
+      <tr>
+        <td><strong>투명한 운영 원칙</strong></td>
+        <td>직접 견적 판매나 알선 수수료 없이 객관적 사실과 기준만 기록 (<a href="/editorial-policy">편집 원칙 보기</a>)</td>
+      </tr>
+    </tbody>
+  </table>
+</Layout>
