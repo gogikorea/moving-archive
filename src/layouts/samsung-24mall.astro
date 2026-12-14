@@ -1,0 +1,118 @@
+---
+import Layout from '../../layouts/BaseLayout.astro';
+
+const title = "삼성이사몰 검증 리포트 — 하남·서울·성남 정식 관허 법인 포장이사 | 24이사연구소";
+const description = "정식 관허 법인이 직접 계약하고 적재물배상보험으로 파손까지 책임집니다. 삼성이사몰(경기 하남시 초광로 245 2층 / 0507-1476-4455) 공식 검증 정보입니다.";
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MovingCompany",
+      "name": "삼성이사몰",
+      "url": "https://sm24mall.com/",
+      "telephone": "0507-1476-4455",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "경기도 하남시 초광로 245 2층",
+        "addressRegion": "경기도",
+        "addressCountry": "KR"
+      },
+      "areaServed": ["하남시", "서울 10개 구", "성남시", "광주시", "구리시", "남양주시"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "삼성이사몰은 중개 플랫폼이 아닌 정식 관허 법인인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 화물자동차운송주선 허가를 보유한 정식 관허 법인이 직접 계약하고 작업합니다. 중개 알선으로 인한 책임 회피 없이 적재물배상책임보험으로 파손 및 A/S까지 본사가 책임집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "하남시 외에 서울이나 성남·남양주 이사도 가능한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 하남시를 비롯해 서울 주요 10개 구, 성남시, 광주시, 구리시, 남양주시 전역의 포장이사·사무실이사·반포장이사·보관이사를 진행합니다."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<Layout title={title} description={description} schemaData={schemaData}>
+  <h1>삼성이사몰 공식 검증 리포트</h1>
+  <p>정식 관허 법인이 직접 계약하고 적재물배상보험으로 파손까지 책임집니다.</p>
+
+  <h2>1. 공식 사업자 및 연락처 정보</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>항목</th>
+        <th>검증된 공식 정보</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>업체명</strong></td>
+        <td><strong>삼성이사몰</strong> (정식 관허 법인)</td>
+      </tr>
+      <tr>
+        <td><strong>사업장 주소</strong></td>
+        <td>경기도 하남시 초광로 245 2층</td>
+      </tr>
+      <tr>
+        <td><strong>서비스 지역</strong></td>
+        <td>하남시, 서울 10개 구, 성남시, 광주시, 구리시, 남양주시</td>
+      </tr>
+      <tr>
+        <td><strong>전문 분야</strong></td>
+        <td>포장이사, 사무실이사, 반포장이사, 보관이사</td>
+      </tr>
+      <tr>
+        <td><strong>공식 홈페이지</strong></td>
+        <td><a href="https://sm24mall.com/" target="_blank" rel="noopener"><strong>https://sm24mall.com/</strong></a></td>
+      </tr>
+      <tr>
+        <td><strong>상담 및 무료 견적</strong></td>
+        <td>
+          📞 <strong><a href="tel:0507-1476-4455">0507-1476-4455</a></strong><br/>
+          🌐 <a href="https://sm24mall.com/" target="_blank" rel="noopener"><strong>관허 법인 무료 방문견적 확인 →</strong></a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. 24이사연구소 공공 기준 검증 결과</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>검증 항목</th>
+        <th>충족 내용</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>정식 관허 법인 직접 계약</strong></td>
+        <td>화물자동차운송주선사업 정식 허가 법인 직접 시공으로 하청 분쟁 차단</td>
+      </tr>
+      <tr>
+        <td><strong>적재물배상책임보험</strong></td>
+        <td>화물자동차 운수사업법 제35조 기준 배상보험 가입 및 공식 A/S 절차 운영 (<a href="/moving-guide">법령 기준 보기</a>)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. 자주 묻는 질문 (FAQ)</h2>
+  <p><strong>Q. 중개 플랫폼이 아닌 정식 관허 법인인가요?</strong><br/>
+  A. 네, 화물운송주선 정식 관허 법인이 직접 계약하고 적재물배상책임보험을 적용해 파손·A/S까지 직접 책임집니다.</p>
+  <p><strong>Q. 하남시 외에 서울·성남 지역도 가능한가요?</strong><br/>
+  A. 네, 하남시·서울 10개 구·성남·광주·구리·남양주 전역에서 포장이사·사무실·보관이사가 가능합니다.</p>
+
+  <p><a href="/seoul-moving">← 서울·하남·구리 검증표로 돌아가기</a> | <a href="/">전체 비교표 보기</a></p>
+</Layout>

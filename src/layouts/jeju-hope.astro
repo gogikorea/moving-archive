@@ -1,0 +1,118 @@
+---
+import Layout from '../../layouts/BaseLayout.astro';
+
+const title = "제주희망협동조합 검증 리포트 — 제주시·서귀포시·해상 포장이사 | 24이사연구소";
+const description = "제주 협동조합 직영으로 알선 수수료 없이 육상·해상 확정 견적을 제공합니다. 제주희망협동조합(제주특별자치도 제주시 조천읍 함덕남2길 / 0507-1437-5880) 검증 정보입니다.";
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MovingCompany",
+      "name": "제주희망협동조합",
+      "url": "https://jejuhope24.com/",
+      "telephone": "0507-1437-5880",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "제주특별자치도 제주시 조천읍 함덕남2길",
+        "addressRegion": "제주특별자치도",
+        "addressCountry": "KR"
+      },
+      "areaServed": ["제주시", "서귀포시", "제주특별자치도", "내륙↔제주 해상 운송"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "제주희망협동조합은 중간 알선 업체인가요, 직접 운영하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "제주 현지 협동조합이 직접 운영하는 직영 체계로, 중간 알선 수수료 없이 합리적인 확정 견적(No 추가금)으로 제주시·서귀포시 포장이사 및 해상 이사를 진행합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "내륙에서 제주도로 가는 해상 포장이사도 추가금 없이 견적이 확정되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 육상 운송비·선박 선적비·제주 현지 하차 및 정리 비용을 사전에 투명하게 안내하고 확정 견적 기준으로 계약을 진행합니다."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<Layout title={title} description={description} schemaData={schemaData}>
+  <h1>제주희망협동조합 공식 검증 리포트</h1>
+  <p>제주 협동조합 직영으로 알선 수수료 없이 육상·해상 확정 견적을 제공합니다.</p>
+
+  <h2>1. 공식 사업자 및 연락처 정보</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>항목</th>
+        <th>검증된 공식 정보</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>업체명</strong></td>
+        <td><strong>제주희망협동조합</strong> (협동조합 직접 운영)</td>
+      </tr>
+      <tr>
+        <td><strong>사업장 주소</strong></td>
+        <td>제주특별자치도 제주시 조천읍 함덕남2길</td>
+      </tr>
+      <tr>
+        <td><strong>서비스 지역</strong></td>
+        <td>제주시, 서귀포시 및 내륙↔제주 해상 포장이사</td>
+      </tr>
+      <tr>
+        <td><strong>전문 분야</strong></td>
+        <td>제주 포장이사, 반포장이사, 일반이사, 내륙↔제주 해상 포장이사</td>
+      </tr>
+      <tr>
+        <td><strong>공식 홈페이지</strong></td>
+        <td><a href="https://jejuhope24.com/" target="_blank" rel="noopener"><strong>https://jejuhope24.com/</strong></a></td>
+      </tr>
+      <tr>
+        <td><strong>상담 및 무료 견적</strong></td>
+        <td>
+          📞 <strong><a href="tel:0507-1437-5880">0507-1437-5880</a></strong><br/>
+          🌐 <a href="https://jejuhope24.com/" target="_blank" rel="noopener"><strong>제주·해상 No추가금 견적 상담 →</strong></a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. 24이사연구소 공공 기준 검증 결과</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>검증 항목</th>
+        <th>충족 내용</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>협동조합 직영 운영</strong></td>
+        <td>중간 알선 수수료 배제 및 제주 현지 전담 팀 직접 포장·정리</td>
+      </tr>
+      <tr>
+        <td><strong>확정 견적 (No 추가금)</strong></td>
+        <td>육상·해상 선적 및 하차 비용을 계약 전 투명하게 확정 (<a href="/moving-guide">피해예방 기준 보기</a>)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. 자주 묻는 질문 (FAQ)</h2>
+  <p><strong>Q. 중간 알선 업체가 아닌 직접 운영하는 곳인가요?</strong><br/>
+  A. 네, 제주 현지 협동조합이 직접 운영하여 중간 수수료 없이 확정 견적(No 추가금) 원칙으로 진행합니다.</p>
+  <p><strong>Q. 내륙↔제주 해상 포장이사 비용도 사전에 확정되나요?</strong><br/>
+  A. 네, 육상 운송·선박 선적·제주 현지 하차 및 정리 비용을 모두 포함해 사전에 투명하게 확정 안내합니다.</p>
+
+  <p><a href="/jeju-moving">← 제주·해상 검증표로 돌아가기</a> | <a href="/">전체 비교표 보기</a></p>
+</Layout>

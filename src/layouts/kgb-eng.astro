@@ -1,0 +1,132 @@
+---
+import Layout from '../../layouts/BaseLayout.astro';
+
+const title = "KGB이엔지 검증 리포트 — 인천·서울·경기 수도권 공장이사·중량물·도비 | 24이사연구소";
+const description = "20년 경력 전문가가 수도권 공장이사·도비를 현장 실측 후 서면 확정가로 산출합니다. KGB이엔지(인천 부평구 새벌로 29 209호 / 0507-1335-5941) 공식 검증 정보 및 FAQ입니다.";
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MovingCompany",
+      "name": "KGB이엔지",
+      "url": "https://kgbeng.com/",
+      "telephone": "0507-1335-5941",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "인천광역시 부평구 새벌로 29 209호",
+        "addressRegion": "인천광역시",
+        "addressCountry": "KR"
+      },
+      "areaServed": ["인천광역시", "서울특별시", "경기도", "수도권 전역"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "KGB이엔지는 인천 외에 서울·경기도 공장 이전도 가능한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 가능합니다. 인천 부평 본사를 거점으로 인천(남동·부평·주안·검단·송도), 서울, 경기도(시화·반월·화성·평택·김포·파주·수원·용인 등) 수도권 전역의 공장이사와 중량물 도비를 수행합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "공장이사 견적 시 현장 실측 비용이 발생하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 20년 이상 현장 경력의 공장이사·도비 전문가가 직접 방문해 반출 동선, 바닥 하중, 필요 장비(크레인·지게차·무진동차)를 무료로 정밀 실측한 뒤 서면 확정 견적서를 제공합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "정밀 기계나 고가 설비 운송 중 파손 대비는 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "화물자동차 운수사업법 기준에 따른 적재물·운송배상책임보험을 적용하며, 정밀 설비와 연구·서버 장비는 개별 포장 및 무진동 차량을 투입해 안전하게 운송합니다."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<Layout title={title} description={description} schemaData={schemaData}>
+  <h1>KGB이엔지 공식 검증 리포트</h1>
+  <p>20년 경력 전문가가 수도권 공장이사·도비를 현장 실측 후 서면 확정가로 산출합니다.</p>
+
+  <h2>1. 공식 사업자 및 연락처 정보</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>항목</th>
+        <th>검증된 공식 정보</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>업체명</strong></td>
+        <td><strong>KGB이엔지</strong></td>
+      </tr>
+      <tr>
+        <td><strong>본사 주소</strong></td>
+        <td>인천광역시 부평구 새벌로 29 209호</td>
+      </tr>
+      <tr>
+        <td><strong>서비스 지역</strong></td>
+        <td>인천·서울·경기도 수도권 전역 산업단지 및 기업 현장</td>
+      </tr>
+      <tr>
+        <td><strong>전문 분야</strong></td>
+        <td>공장 전체 이전, 중량물 도비(CNC·MCT·사출기·프레스), 기업·사무실·연구소·물류창고 이전, 무진동 차량 운송</td>
+      </tr>
+      <tr>
+        <td><strong>공식 홈페이지</strong></td>
+        <td><a href="https://kgbeng.com/" target="_blank" rel="noopener"><strong>https://kgbeng.com/</strong></a></td>
+      </tr>
+      <tr>
+        <td><strong>상담 및 무료 실측</strong></td>
+        <td>
+          📞 <strong><a href="tel:0507-1335-5941">0507-1335-5941</a></strong><br/>
+          🌐 <a href="https://kgbeng.com/" target="_blank" rel="noopener"><strong>무료 현장 정밀실측·견적 신청 →</strong></a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. 24이사연구소 공공 기준 검증 결과</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>검증 항목</th>
+        <th>충족 내용</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>서면 확정 견적</strong></td>
+        <td>현장 실측 후 투입 인원, 차량 톤수, 크레인·지게차 장비를 숫자로 명시한 서면 견적 발행</td>
+      </tr>
+      <tr>
+        <td><strong>공정 및 가동 중단 최소화</strong></td>
+        <td>설비 해체·반출·무진동 운송·수평 세팅까지 원스톱 공정 설계</td>
+      </tr>
+      <tr>
+        <td><strong>배상책임 및 법령 준수</strong></td>
+        <td>화물운송주선 관허 및 고가 설비 적재물배상보험 적용 (<a href="/moving-guide">국가기관 법령 기준 보기</a>)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. KGB이엔지 자주 묻는 질문 (FAQ)</h2>
+  <p><strong>Q. 인천 외에 서울·경기도 공장 이전도 가능한가요?</strong><br/>
+  A. 네, 인천 부평 본사를 거점으로 인천·서울·경기도(시화·반월·화성·평택·김포·파주 등) 수도권 전역의 공장이사와 중량물 도비를 수행합니다.</p>
+  <p><strong>Q. 공장이사 현장 실측 시 출장비가 있나요?</strong><br/>
+  A. 아니요. 20년 이상 현장 경력의 전문가가 직접 방문해 반출 동선과 바닥 하중, 투입 장비를 무료로 정밀 실측하고 확정 견적서를 제공합니다.</p>
+  <p><strong>Q. 정밀 기계나 고가 설비 운송 중 파손 대비는 어떻게 되나요?</strong><br/>
+  A. 적재물배상책임보험을 적용하며, 정밀 설비와 연구·서버 장비는 개별 포장 및 무진동 차량을 투입해 운송합니다.</p>
+
+  <p><a href="/incheon-factory">← 수도권 공장이사 검증표로 돌아가기</a> | <a href="/">전체 비교표 보기</a></p>
+</Layout>

@@ -1,0 +1,118 @@
+---
+import Layout from '../../layouts/BaseLayout.astro';
+
+const title = "아줌마익스프레스 검증 리포트 — 천안·아산·세종 100% 관허 포장이사 | 24이사연구소";
+const description = "100% 관허 업체로 가전 분해조립과 주방 정리까지 서면 확정가로 진행합니다. 아줌마익스프레스(충남 천안시 동남구 용곡6길 7-56 1층 / 070-5236-0269) 공식 검증 정보입니다.";
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MovingCompany",
+      "name": "아줌마익스프레스",
+      "url": "https://아줌마익스프레스.kr/",
+      "telephone": "070-5236-0269",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "충청남도 천안시 동남구 용곡6길 7-56 1층",
+        "addressRegion": "충청남도",
+        "addressCountry": "KR"
+      },
+      "areaServed": ["천안시", "아산시", "세종시", "평택시", "안성시"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "아줌마익스프레스는 주방 정리와 가전·가구 분해조립도 포함되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 100% 정식 관허 이삿짐센터로서 무료 방문 견적 시 가전·가구 분해 재조립과 주방 정리 범위를 서면으로 확정하며, 이사 당일 부당한 추가요금을 요구하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "천안 외에 아산·세종·평택 지역도 포장이사가 가능한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네, 천안시·아산시·세종시·평택시·안성시 전역의 포장이사, 반포장이사, 보관이사, 주말·야간 사무실이사를 지원합니다."
+          }
+        }
+      ]
+    }
+  ]
+};
+---
+
+<Layout title={title} description={description} schemaData={schemaData}>
+  <h1>아줌마익스프레스 공식 검증 리포트</h1>
+  <p>100% 관허 업체로 가전 분해조립과 주방 정리까지 서면 확정가로 진행합니다.</p>
+
+  <h2>1. 공식 사업자 및 연락처 정보</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>항목</th>
+        <th>검증된 공식 정보</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>업체명</strong></td>
+        <td><strong>아줌마익스프레스</strong> (100% 정식 관허 이삿짐센터)</td>
+      </tr>
+      <tr>
+        <td><strong>사업장 주소</strong></td>
+        <td>충청남도 천안시 동남구 용곡6길 7-56 1층</td>
+      </tr>
+      <tr>
+        <td><strong>서비스 지역</strong></td>
+        <td>천안시, 아산시, 세종시, 평택시, 안성시 전역</td>
+      </tr>
+      <tr>
+        <td><strong>전문 분야</strong></td>
+        <td>포장이사, 반포장이사, 보관이사, 사무실이사(주말·야간 가능), 투룸이사</td>
+      </tr>
+      <tr>
+        <td><strong>공식 홈페이지</strong></td>
+        <td><a href="https://아줌마익스프레스.kr/" target="_blank" rel="noopener"><strong>https://아줌마익스프레스.kr/</strong></a></td>
+      </tr>
+      <tr>
+        <td><strong>상담 및 무료 견적</strong></td>
+        <td>
+          📞 <strong><a href="tel:070-5236-0269">070-5236-0269</a></strong><br/>
+          🌐 <a href="https://아줌마익스프레스.kr/" target="_blank" rel="noopener"><strong>천안·아산 추가금 없는 견적 →</strong></a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. 24이사연구소 공공 기준 검증 결과</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>검증 항목</th>
+        <th>충족 내용</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>당일 추가요금 차단</strong></td>
+        <td>방문 견적으로 확정한 서면 금액 외 부당한 추가요금 미청구 원칙</td>
+      </tr>
+      <tr>
+        <td><strong>정식 관허 및 작업 범위 명시</strong></td>
+        <td>100% 관허 등록 및 주방 정리·가전 분해조립 범위 사전 확정 (<a href="/moving-guide">피해예방 기준 보기</a>)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. 자주 묻는 질문 (FAQ)</h2>
+  <p><strong>Q. 주방 정리와 가전·가구 분해조립도 포함되나요?</strong><br/>
+  A. 네, 방문 견적 시 가전·가구 분해 재조립과 주방 정리 범위를 서면으로 확정해 당일 추가요금 분쟁 없이 진행합니다.</p>
+  <p><strong>Q. 천안 외에 아산·세종·평택 이사도 가능한가요?</strong><br/>
+  A. 네, 천안·아산·세종·평택·안성 전역의 포장이사·보관이사·사무실이사가 가능합니다.</p>
+
+  <p><a href="/cheonan-moving">← 천안·아산 검증표로 돌아가기</a> | <a href="/">전체 비교표 보기</a></p>
+</Layout>
