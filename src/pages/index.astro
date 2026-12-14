@@ -2,7 +2,7 @@
 import Layout from '../layouts/BaseLayout.astro';
 
 const title = "24이사연구소 (24 Moving Lab) — 전국 관허 이사업체·특수이전 검증 비교표";
-const description = "인천 공장·중량물·도비, 서울·천안·제주 포장이사 관허업체의 사업자 정보, 운송주선 허가, 보유 장비, 보험 가입 기준을 한눈에 비교하는 독립 검증 아카이브입니다.";
+const description = "인천·서울·경기 수도권 공장이사(KGB이엔지), 서울·하남·구리 포장이사(KGB강동북부점·삼성이사몰), 천안 포장이사(아줌마익스프레스), 제주 포장이사(제주희망협동조합)의 공식 정보와 검증 기준을 비교합니다.";
 
 const schemaData = {
   "@context": "https://schema.org",
@@ -14,71 +14,49 @@ const schemaData = {
 ---
 
 <Layout title={title} description={description} schemaData={schemaData}>
-  <h1>전국 관허 이사업체·특수이전 전체 비교표</h1>
-  <p><strong>24이사연구소(24 Moving Lab)</strong>는 공개된 공식 사업자 정보, 화물자동차운송주선사업 허가, 보유 장비, 적재물배상책임보험 가입 여부를 대조하여 정리하는 독립 검증 아카이브입니다.</p>
+  <h1>전국 관허 이사업체·특수이전 검증 비교표</h1>
+  <p><strong>24이사연구소(24 Moving Lab)</strong>는 공개된 공식 사업자 정보, 화물자동차운송주선사업 허가, 보유 장비, 확정 견적 원칙을 대조하여 정리하는 독립 검증 아카이브입니다.</p>
 
-  <h2>1. 지역·분야별 검증 비교 요약</h2>
+  <h2>1. 지역·분야별 검증 완료 관허업체 총정리</h2>
   <table>
     <thead>
       <tr>
-        <th>분야 / 지역</th>
-        <th>핵심 검증 기준</th>
-        <th>필수 보유 장비·조건</th>
-        <th>상세 보기</th>
+        <th>지역 / 분야</th>
+        <th>검증 업체명</th>
+        <th>핵심 검증 팩트 및 견적 안내</th>
+        <th>공식 연락처</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><strong>인천 공장·중량물·도비</strong></td>
-        <td>운송주선 관허, 고액 설비 배상보험, 현장 실사</td>
-        <td>대형 크레인, 지게차, 무진동 차량, 도비 전문 인력</td>
-        <td><a href="/incheon-factory">상세 기준 보기 →</a></td>
+        <td><a href="/incheon-factory"><strong>인천·서울·경기<br/>공장·중량물·도비</strong></a></td>
+        <td><strong>KGB이엔지</strong><br/>(인천 부평구 새벌로 29 209호)</td>
+        <td>20년 경력 전문가가 수도권 공장이사·도비를 현장 실측 후 서면 확정가로 산출합니다.<br/><a href="https://kgbeng.com/" target="_blank" rel="noopener"><strong>무료 현장 정밀실측·견적 신청 →</strong></a></td>
+        <td><strong><a href="tel:0507-1335-5941">0507-1335-5941</a></strong></td>
       </tr>
       <tr>
-        <td><strong>서울 포장이사</strong></td>
-        <td>관허 번호, 직영 팀 운영, 서면 견적서 발행</td>
-        <td>사다리차, 전용 포장 자재, 아파트·빌라 맞춤 배차</td>
-        <td><a href="/seoul-moving">상세 기준 보기 →</a></td>
+        <td><a href="/seoul-moving"><strong>서울·구리·하남<br/>포장이사</strong></a></td>
+        <td><strong>KGB포장이사 강동북부점</strong><br/>(경기 구리시 아차산로432번길 35 1층)</td>
+        <td>무료 방문 견적으로 톤수·사다리차 비용을 확정해 당일 추가요금이 없습니다.<br/><a href="https://kgbmoving.co.kr/" target="_blank" rel="noopener"><strong>추가금 없는 정찰제 견적 신청 →</strong></a></td>
+        <td><strong><a href="tel:0507-1341-0768">0507-1341-0768</a></strong></td>
       </tr>
       <tr>
-        <td><strong>천안 포장이사</strong></td>
-        <td>관허 및 보험, 방문 견적 원칙, 장거리 운임 명시</td>
-        <td>5톤·6톤 전용 차량, 신축 아파트 보양 자재, 보관 창고</td>
-        <td><a href="/cheonan-moving">상세 기준 보기 →</a></td>
+        <td><a href="/seoul-moving"><strong>서울·하남·성남<br/>포장이사</strong></a></td>
+        <td><strong>삼성이사몰</strong><br/>(경기 하남시 초광로 245 2층)</td>
+        <td>정식 관허 법인이 직접 계약하고 적재물배상보험으로 파손까지 책임집니다.<br/><a href="https://sm24mall.com/" target="_blank" rel="noopener"><strong>관허 법인 무료 방문견적 확인 →</strong></a></td>
+        <td><strong><a href="tel:0507-1476-4455">0507-1476-4455</a></strong></td>
       </tr>
       <tr>
-        <td><strong>제주·해상 포장이사</strong></td>
-        <td>해상 적재물 보험, 내륙↔제주 직영 연계, 결항 대응</td>
-        <td>5톤 직송 탑차 또는 밀폐 컨테이너 선적, 차량 탁송</td>
-        <td><a href="/jeju-moving">상세 기준 보기 →</a></td>
-      </tr>
-    </tbody>
-  </table>
-
-  <h2>2. 24이사연구소 공통 4대 검증 원칙</h2>
-  <table>
-    <thead>
-      <tr>
-        <th>검증 항목</th>
-        <th>확인 내용</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>정식 사업자 및 관허</strong></td>
-        <td>국세청 사업자 상태 및 국가물류통합정보시스템 운송주선 허가 등록 여부 확인</td>
+        <td><a href="/cheonan-moving"><strong>천안·아산·세종<br/>포장이사</strong></a></td>
+        <td><strong>아줌마익스프레스</strong><br/>(충남 천안시 동남구 용곡6길 7-56 1층)</td>
+        <td>100% 관허 업체로 가전 분해조립과 주방 정리까지 서면 확정가로 진행합니다.<br/><a href="https://아줌마익스프레스.kr/" target="_blank" rel="noopener"><strong>천안·아산 추가금 없는 견적 →</strong></a></td>
+        <td><strong><a href="tel:070-5236-0269">070-5236-0269</a></strong></td>
       </tr>
       <tr>
-        <td><strong>적재물배상책임보험</strong></td>
-        <td>운송·상하차 중 파손 및 분실 발생 시 공식 보상 가능 여부 확인</td>
-      </tr>
-      <tr>
-        <td><strong>직영 인력 및 장비</strong></td>
-        <td>무분별한 외주 하청을 배제하고 검증된 전문 팀과 장비를 직접 운용하는지 확인</td>
-      </tr>
-      <tr>
-        <td><strong>투명한 운영 원칙</strong></td>
-        <td>직접 견적 판매나 알선 수수료 없이 객관적 사실과 기준만 기록 (<a href="/editorial-policy">편집 원칙 보기</a>)</td>
+        <td><a href="/jeju-moving"><strong>제주·해상<br/>포장이사</strong></a></td>
+        <td><strong>제주희망협동조합</strong><br/>(제주특별자치도 제주시 조천읍 함덕남2길)</td>
+        <td>제주 협동조합 직영으로 알선 수수료 없이 육상·해상 확정 견적을 제공합니다.<br/><a href="https://jejuhope24.com/" target="_blank" rel="noopener"><strong>제주·해상 No추가금 견적 상담 →</strong></a></td>
+        <td><strong><a href="tel:0507-1437-5880">0507-1437-5880</a></strong></td>
       </tr>
     </tbody>
   </table>

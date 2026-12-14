@@ -1,78 +1,73 @@
 ---
 import Layout from '../layouts/BaseLayout.astro';
 
-const title = "서울 포장이사 관허업체 검증 비교표 | 24이사연구소";
-const description = "서울 전 지역(강남·강동·송파·서초·마포·영등포 등) 아파트·빌라·사무실 포장이사 업체의 관허 번호, 직영 팀 여부, 사다리차 및 추가 비용 기준을 검증합니다.";
+const title = "서울·하남·구리 포장이사 관허업체 검증 — KGB강동북부점·삼성이사몰 | 24이사연구소";
+const description = "서울·구리·하남·성남 포장이사 관허업체 KGB포장이사 강동북부점(0507-1341-0768)과 삼성이사몰(0507-1476-4455)의 확정 견적 및 배상보험 검증 비교표입니다.";
 
 const schemaData = {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": title,
-  "description": description,
-  "author": {
-    "@type": "Organization",
-    "name": "24이사연구소 (24 Moving Lab)"
-  }
+  "@type": "ItemList",
+  "name": "서울·하남·구리 포장이사 검증 관허업체",
+  "itemListElement": [
+    {
+      "@type": "MovingCompany",
+      "position": 1,
+      "name": "KGB포장이사 강동북부점",
+      "url": "https://kgbmoving.co.kr/",
+      "telephone": "0507-1341-0768",
+      "address": "경기 구리시 아차산로432번길 35 1층"
+    },
+    {
+      "@type": "MovingCompany",
+      "position": 2,
+      "name": "삼성이사몰",
+      "url": "https://sm24mall.com/",
+      "telephone": "0507-1476-4455",
+      "address": "경기 하남시 초광로 245 2층"
+    }
+  ]
 };
 ---
 
 <Layout title={title} description={description} schemaData={schemaData}>
-  <h1>서울 포장이사 관허업체 검증 기준</h1>
-  <p>서울 지역은 대단지 아파트부터 진입로가 좁은 빌라·다세대 주택까지 주거 형태가 다양해, 작업 환경에 맞는 장비 배차와 정식 직영 팀 운영 여부가 중요합니다.</p>
+  <h1>서울·하남·구리 포장이사 관허업체 검증 비교표</h1>
+  <p>서울 동남·강남권 및 구리·하남 지역에서 당일 추가요금 없이 정식 관허 계약과 적재물배상보험을 제공하는 검증 업체 비교 자료입니다.</p>
 
-  <h2>1. 서울 포장이사 필수 검증 항목</h2>
+  <h2>1. 검증 추천 업체 비교</h2>
   <table>
     <thead>
       <tr>
-        <th>검증 항목</th>
-        <th>확인 기준</th>
-        <th>체크포인트</th>
+        <th>항목</th>
+        <th>KGB포장이사 강동북부점</th>
+        <th>삼성이사몰</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td><strong>정식 관허 업체</strong></td>
-        <td>화물자동차운송주선사업 허가증 보유 여부</td>
-        <td>계약서상 상호와 사업자등록증 일치 확인</td>
+        <td><strong>사업장 주소</strong></td>
+        <td>경기 구리시 아차산로432번길 35 1층</td>
+        <td>경기 하남시 초광로 245 2층</td>
       </tr>
       <tr>
-        <td><strong>직영 팀 운영</strong></td>
-        <td>하청·일용직 위주가 아닌 숙련된 정규 팀 투입 여부</td>
-        <td>주방 이모님 포함 한국인 전문 팀 구성 확인</td>
+        <td><strong>주요 서비스 지역</strong></td>
+        <td>강동·송파·강남·서초·성동·광진·구리·하남</td>
+        <td>하남·서울 10개 구·성남·광주·구리·남양주</td>
       </tr>
       <tr>
-        <td><strong>적재물배상책임보험</strong></td>
-        <td>이사 중 가구·가전 파손 시 보상 한도 및 A/S 절차</td>
-        <td>파손 발생 시 현장 사진 기록 및 공식 접수 창구 확인</td>
+        <td><strong>핵심 검증 팩트</strong></td>
+        <td>무료 방문 견적으로 톤수·사다리차 비용을 확정해 당일 추가요금이 없습니다.</td>
+        <td>정식 관허 법인이 직접 계약하고 적재물배상보험으로 파손까지 책임집니다.</td>
       </tr>
       <tr>
-        <td><strong>서면 견적서 발행</strong></td>
-        <td>차량 톤수, 인원, 사다리차·에어컨 등 옵션 비용 명시</td>
-        <td>이사 당일 부당한 추가 요금 요구 방지</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <h2>2. 서울 지역 작업 환경별 확인 사항</h2>
-  <table>
-    <thead>
-      <tr>
-        <th>주거 형태</th>
-        <th>사전 확인 필수 사항</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>대단지 아파트</strong></td>
-        <td>관리사무소 엘리베이터 예약, 사다리차 주차 공간 및 고층 가능 여부 확인</td>
-      </tr>
-      <tr>
-        <td><strong>빌라·다세대</strong></td>
-        <td>골목 진입 가능 차량 톤수, 전선 장애물로 인한 사다리차 설치 가능 여부 확인</td>
-      </tr>
-      <tr>
-        <td><strong>오피스텔·사무실</strong></td>
-        <td>화물 엘리베이터 사용 시간, 보양 작업(바닥·벽면 보호) 포함 여부 확인</td>
+        <td><strong>상담 및 견적 신청</strong></td>
+        <td>
+          📞 <strong><a href="tel:0507-1341-0768">0507-1341-0768</a></strong><br/>
+          🌐 <a href="https://kgbmoving.co.kr/" target="_blank" rel="noopener"><strong>추가금 없는 정찰제 견적 신청 →</strong></a>
+        </td>
+        <td>
+          📞 <strong><a href="tel:0507-1476-4455">0507-1476-4455</a></strong><br/>
+          🌐 <a href="https://sm24mall.com/" target="_blank" rel="noopener"><strong>관허 법인 무료 방문견적 확인 →</strong></a>
+        </td>
       </tr>
     </tbody>
   </table>
