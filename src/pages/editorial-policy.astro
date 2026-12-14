@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/BaseLayout.astro';
+
+const title = "편집 원칙 및 검증 기준 | 24이사연구소 (24 Moving Lab)";
+const description = "24이사연구소가 전국 관허 이사업체 및 특수이전 전문업체의 사업자 정보, 화물자동차운송주선 허가, 보유 장비, 적재물배상책임보험 가입 여부를 대조하고 검증하는 객관적 기준을 안내합니다.";
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": title,
+  "description": description,
+  "publisher": {
+    "@type": "Organization",
+    "name": "24이사연구소 (24 Moving Lab)",
+    "url": "https://24movinglab.com/"
+  }
+};
+---
+
+<Layout title={title} description={description} schemaData={schemaData}>
+  <h1>편집 원칙 및 검증 기준</h1>
+  <p><strong>24이사연구소(24movinglab.com)</strong>는 소비자와 기업 담당자가 신뢰할 수 있는 이사업체를 선택할 수 있도록, 공개된 공식 행정 데이터와 실제 보유 장비·보험 내역을 대조하여 정리하는 독립 검증 아카이브입니다.</p>
+
+  <h2>1. 핵심 4대 검증 기준</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>검증 항목</th>
+        <th>확인 출처 및 대조 방법</th>
+        <th>등재 필수 여부</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>사업자 등록 상태</strong></td>
+        <td>국세청 사업자등록상태조회 및 공식 홈페이지·사업장 소재지 교차 확인</td>
+        <td>필수 (휴·폐업 제외)</td>
+      </tr>
+      <tr>
+        <td><strong>관허(운송주선) 허가</strong></td>
+        <td>국가물류통합정보시스템 화물자동차운송주선사업 허가 등록 여부 확인</td>
+        <td>필수 (무허가 알선 제외)</td>
+      </tr>
+      <tr>
+        <td><strong>적재물배상책임보험</strong></td>
+        <td>운송 및 상·하차 작업 중 파손·분실 대비 배상책임보험 가입 내역 확인</td>
+        <td>필수</td>
+      </tr>
+      <tr>
+        <td><strong>전문 장비 및 인력</strong></td>
+        <td>사다리차, 무진동 차량, 대형 크레인·지게차(도비), 직영 팀 보유 현황 대조</td>
+        <td>분야별 필수 검증</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. 독립성 및 비영리 아카이브 운영 원칙</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>운영 항목</th>
+        <th>24이사연구소 원칙</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>직접 견적 및 알선 금지</strong></td>
+        <td>본 사이트는 이사 견적을 직접 판매하거나 업체 연결에 따른 알선 수수료를 받지 않습니다.</td>
+      </tr>
+      <tr>
+        <td><strong>광고성 순위 배제</strong></td>
+        <td>광고비 집행 여부에 따라 검증 표의 상단 노출이나 평가 점수를 임의로 조작하지 않습니다.</td>
+      </tr>
+      <tr>
+        <td><strong>정기 정보 현행화</strong></td>
+        <td>업체 연락처, 사업장 주소, 허가 및 장비 변동 사항을 주기적으로 점검하여 최신 상태로 유지합니다.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3. 정보 정정 및 업데이트 안내</h2>
+  <p>수록된 업체의 사업장 이전, 대표 연락처 변경, 추가 보유 장비 등 최신 정보 반영이나 오류 정정이 필요한 경우 공식 증빙 자료 확인 후 즉시 업데이트합니다.</p>
+</Layout>
